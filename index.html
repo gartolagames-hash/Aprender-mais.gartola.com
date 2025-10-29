@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aprenda+ | Seu Site de Estudos</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to right, #5DADE2, #85C1E9);
+      color: #fff;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+
+    header {
+      background-color: #2E86C1;
+      padding: 20px;
+      font-size: 28px;
+      font-weight: bold;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .materias {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin: 40px 0;
+      gap: 25px;
+    }
+
+    .card {
+      background-color: #fff;
+      color: #2C3E50;
+      width: 250px;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    }
+
+    .card h2 {
+      color: #2874A6;
+      margin-bottom: 10px;
+    }
+
+    .btn {
+      background-color: #2E86C1;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background 0.3s;
+      font-weight: bold;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .btn:hover {
+      background-color: #1B4F72;
+    }
+
+    footer {
+      background-color: #2E86C1;
+      padding: 15px;
+      font-size: 14px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>📚 Aprenda+ — Estude de Forma Divertida!</header>
+
+  <section class="materias">
+    <div class="card">
+      <h2>Matemática</h2>
+      <p>Aprenda operações, frações, geometria e muito mais!</p>
+      <a href="matematica.html" class="btn">Estudar Matemática</a>
+    </div>
+
+    <div class="card">
+      <h2>Português</h2>
+      <p>Estude gramática, interpretação de texto e ortografia.</p>
+      <a href="portugues.html" class="btn">Estudar Português</a>
+    </div>
+
+    <div class="card">
+      <h2>Ciências</h2>
+      <p>Descubra o corpo humano, animais, plantas e o universo!</p>
+      <a href="ciencias.html" class="btn">Estudar Ciências</a>
+    </div>
+
+    <div class="card">
+      <h2>Geografia</h2>
+      <p>Explore continentes, climas e paisagens do planeta.</p>
+      <a href="geografia.html" class="btn">Estudar Geografia</a>
+    </div>
+
+    <div class="card">
+      <h2>História</h2>
+      <p>Viaje no tempo e aprenda sobre civilizações antigas.</p>
+      <a href="historia.html" class="btn">Estudar História</a>
+    </div>
+  </section>
+
+  <footer>© 2025 Aprenda+ | Incentivando o saber de forma divertida!</footer>
+
+</body>
+</html>
